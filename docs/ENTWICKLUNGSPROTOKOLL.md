@@ -16,3 +16,15 @@
 **Datenschutz:** Keine Zugangsdaten, Tokens oder personenbezogenen Drive-Inhalte protokolliert.
 
 **Ergebnis:** siehe `TECHNISCHER_STATUS.md`, offene Punkte in `OFFENE_AUFGABEN.md`.
+
+## 2026-12-15 – Phase 0.1: Agenten- und Infrastrukturtest
+**Ausgeführt:**
+- 3 native Subagenten (A: PPTX-Erstellung, B: visuelle QS, C: Regel-Persistenz) parallel gestartet, alle abgeschlossen.
+- Aussage von Agent B zu python-pptx durch Gegenprüfung widerlegt.
+- Ruflo 3.88.0: Metadaten, Signaturen, `postinstall.cjs` geprüft; isolierte Installation im Scratchpad; `init` mit allen globalen Optionen deaktiviert; Swarm/Agent/Task/Doctor/MCP getestet.
+- Google Drive: Ordner + Unterordner angelegt, 3-Folien-PPTX hochgeladen, rückgelesen, SHA256 identisch.
+- `TEST-ENTSCHEIDUNG-001` angelegt.
+
+**Nicht ausgeführt:** globale Installation, API-Aufrufe mit Kosten, Freischaltung blockierter Hosts, Ruflo-Integration in Claude Code.
+
+Details: `AGENTENTEST_PHASE_0_1.md`.
