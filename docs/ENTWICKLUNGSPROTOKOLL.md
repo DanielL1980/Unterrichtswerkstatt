@@ -42,3 +42,7 @@ Details: `AGENTENTEST_PHASE_0_1.md`.
 
 ## 2026-12-15 – Ruflo-Nachweise nach Drive übertragen
 - Auftrag `RUFLO_NACHWEISE.md`: 4 Nachweisdateien aus Commit 28ad1d2 nach Drive, Rücklesen SHA256 identisch, keine Zugangsdaten. Zählweise 26 vs. 29 erläutert in `docs/berichte/RUFLO_NACHWEISE_UEBERTRAGUNG.md`.
+
+## 2026-12-15 – Phase 0.2: Neustarttest
+- Interaktiver Ruflo-Test (Testkennung UW-P02-868DD1C63387), Aufgaben task-1797366482001-t1rfr5 / task-1797366482017-5tqrii completed, BESTANDEN.
+- Drive: PHASE_0.2_NEUSTARTTEST.md (1oB0t81u5rLQzG7CzU0idDFsiKe2m9ytm) und Testdatei (1U8B5wkWVaqC8NkRdutT7uBQEP5TB7Gf5) rückgelesen identisch.

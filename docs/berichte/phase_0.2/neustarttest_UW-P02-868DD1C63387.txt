@@ -1,0 +1,3 @@
+Unterrichtswerkstatt 3.0 – Phase 0.2 Neustarttest
+Testkennung: UW-P02-868DD1C63387
+Neutrale Testdatei ohne Unterrichtsinhalte.
