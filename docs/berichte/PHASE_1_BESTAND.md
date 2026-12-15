@@ -2,7 +2,7 @@
 
 Stand: 2026-12-15 · Auftrag: Drive `00 – Technische Einrichtung/PHASE_1_AUFTRAG.md` (ID `1pIbtmN87Yd85FPZaZRqbgjC7_D67ql9x`)
 Umgebung: Cloudumgebung **Unterrichtswerkstatt** (`env_011n8yaNywGaHjev6UxWPsvV`), frische Sitzung, Netzwerk „limited“, keine Zusatz-Hosts.
-Arbeitsbranch: `claude/bold-carson-pwdhqk` · Pull Request: PR_PLATZHALTER
+Arbeitsbranch: `claude/bold-carson-pwdhqk` · Pull Request: [#3](https://github.com/DanielL1980/Unterrichtswerkstatt/pull/3) (ohne automatischen Merge)
 Gesamtergebnis: **Teilblockade** – Auftrag 1 und 3 erfüllt, Auftrag 2 durch Proxy-Sperre blockiert.
 
 ## 1. origin/main und PR 2
@@ -77,7 +77,7 @@ Grundabweichung 3,55 %: Schriften **Prata, Raleway, BundesSans Office** im Conta
 | P1-A3.1 Kopietests T1/T2 | `task-1797368417362-q9sfik` | completed |
 | P1-A3.2 Gegenprobe T3/T4 | `task-1797368417380-q19rlw` | completed (mit Befund T4) |
 | P1-A3.3 Render-Vergleich | `task-1797368417400-ylyf8p` | completed |
-| P1-A4 Branch, PR, Drive-Bericht | `task-1797368357091-vfq8hl` | completed nach Drive-Rücklesen |
+| P1-A4 Branch, PR, Drive-Bericht | `task-1797368357091-vfq8hl` | in_progress bei Berichtserstellung; Abschluss nach Drive-Rücklesen |
 
 Abgeschlossene Agententests aus Phase 0.1 nicht wiederholt.
 
