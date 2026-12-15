@@ -1,8 +1,10 @@
 {
   "mcpServers": {
     "claude-flow": {
-      "command": "npx",
-      "args": ["-y", "ruflo@3.88.0", "mcp", "start"],
+      "command": "bash",
+      "args": [
+        "${CLAUDE_PROJECT_DIR:-.}/tools/ruflo-mcp.sh"
+      ],
       "env": {
         "npm_config_update_notifier": "false",
         "CLAUDE_FLOW_MODE": "v3",
