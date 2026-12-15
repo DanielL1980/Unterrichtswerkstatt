@@ -1,0 +1,44 @@
+# Entwicklungsprotokoll
+
+## 2026-12-15 – Phase 0: Technische Bestandsaufnahme
+**Ausgeführt:**
+- `git status`, `git ls-remote`, `gh api repos/<repo>` → Zugriff und Push-Rechte bestätigt
+- `uname`, `/etc/os-release`, `nproc`, `free`, `df` → Laufzeitumgebung
+- `node -v`, `npm -v`, `python3 --version`, `git --version`, `soffice --version`
+- `claude --version`; Subagenten-Typen aus Sitzungskonfiguration
+- `npm view ruflo`, `npm view @claude-flow/cli`, README über raw.githubusercontent.com
+- `curl` auf ausgewählte Hosts → Netzwerkfreigaben
+- Google-Drive-Konnektor: `list_recent_files` (1 Eintrag, Metadaten)
+- Umgebungskonfiguration über `get_environment` gelesen
+
+**Nicht ausgeführt (Vorgabe):** Ruflo-Installation, kostenpflichtige Dienste, Änderung von Umgebungseinstellungen.
+
+**Datenschutz:** Keine Zugangsdaten, Tokens oder personenbezogenen Drive-Inhalte protokolliert.
+
+**Ergebnis:** siehe `TECHNISCHER_STATUS.md`, offene Punkte in `OFFENE_AUFGABEN.md`.
+
+## 2026-12-15 – Phase 0.1: Agenten- und Infrastrukturtest
+**Ausgeführt:**
+- 3 native Subagenten (A: PPTX-Erstellung, B: visuelle QS, C: Regel-Persistenz) parallel gestartet, alle abgeschlossen.
+- Aussage von Agent B zu python-pptx durch Gegenprüfung widerlegt.
+- Ruflo 3.88.0: Metadaten, Signaturen, `postinstall.cjs` geprüft; isolierte Installation im Scratchpad; `init` mit allen globalen Optionen deaktiviert; Swarm/Agent/Task/Doctor/MCP getestet.
+- Google Drive: Ordner + Unterordner angelegt, 3-Folien-PPTX hochgeladen, rückgelesen, SHA256 identisch.
+- `TEST-ENTSCHEIDUNG-001` angelegt.
+
+**Nicht ausgeführt:** globale Installation, API-Aufrufe mit Kosten, Freischaltung blockierter Hosts, Ruflo-Integration in Claude Code.
+
+Details: `AGENTENTEST_PHASE_0_1.md`.
+- PHASE_0.1_ABSCHLUSSBERICHT.md in Drive abgelegt (ID 188pxYVlM-I51c3rIlJ3nufQixODaHaql), SHA256 rückgelesen identisch; Übergaberegel in CLAUDE.md.
+
+## 2026-12-15 – Phase 0.1 (korrigiert): Ruflo-Integration
+- Auftrag `PHASE_0.1_PRUEFUNG_UND_AUFTRAG.md` aus Drive gelesen. ENTSCHEIDUNG-001: Ruflo verbindlich.
+- Ruflo 3.88.0 projektlokal per `package.json`/`package-lock.json`, MCP-Server in `.mcp.json`.
+- Echter Koordinationstest: 5 headless Claude-Code-Läufe mit Ruflo-MCP (Koordinator, Ersteller, Prüfer ×3). 29 Ruflo-Werkzeugaufrufe. Ruflo-Aufgaben: 2 completed, 2 failed (Schreibrecht des Prüfers fehlte; per `task_retry` wiederholt).
+- Ergebnisdatei und Prüfbericht (BESTANDEN) in `docs/berichte/phase_0.1_ruflo/`.
+- Angezeigter Kostenwert der Läufe gesamt ≈ 2,08 USD (inkl. Vorab-Test 0,19 USD); Abrechnung über die bestehende Claude-Code-Anmeldung, kein zusätzlicher Dienst.
+- Blockiert durch Sicherheitsprüfung: automatische MCP-Freigabe und SessionStart-Hook.
+- Prüfskripte nach `tools/` übernommen und getestet.
+- PHASE_0.1_RUFLO.md in Drive abgelegt (ID 1CXtvREoQs_z1xZtwsUAW__EDRgBKXZ5y), rückgelesen identisch; PR #1 erstellt.
+
+## 2026-12-15 – Ruflo-Nachweise nach Drive übertragen
+- Auftrag `RUFLO_NACHWEISE.md`: 4 Nachweisdateien aus Commit 28ad1d2 nach Drive, Rücklesen SHA256 identisch, keine Zugangsdaten. Zählweise 26 vs. 29 erläutert in `docs/berichte/RUFLO_NACHWEISE_UEBERTRAGUNG.md`.
