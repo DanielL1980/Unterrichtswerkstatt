@@ -22,6 +22,10 @@
 - Koordination über Ruflo-Aufgaben: `task_create` → `task_update` (in_progress) → `task_complete`;
   Fehlschläge als `failed` markieren und mit `task_retry` wiederholen.
 - Ruflo-Laufzeitdaten (`.claude-flow/`, `.swarm/`) nicht committen.
+- Autostart (ENTSCHEIDUNG-002): Cloudumgebung „Unterrichtswerkstatt“ stellt Ruflo per Setup-Skript
+  (`tools/setup.sh`) vor dem MCP-Start bereit; `claude-flow` startet lokal über `tools/ruflo-mcp.sh`;
+  Freigabe nur `enabledMcpjsonServers: ["claude-flow"]` in `.claude/settings.json`.
+  Keine pauschale Werkzeugfreigabe, kein `enableAllProjectMcpServers`.
 
 ## Entscheidungen
 - Alle verbindlichen Entscheidungen liegen in `docs/entscheidungen/` und sind zu beachten.
