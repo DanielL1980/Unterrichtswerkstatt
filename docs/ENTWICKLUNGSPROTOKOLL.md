@@ -29,3 +29,12 @@
 
 Details: `AGENTENTEST_PHASE_0_1.md`.
 - PHASE_0.1_ABSCHLUSSBERICHT.md in Drive abgelegt (ID 188pxYVlM-I51c3rIlJ3nufQixODaHaql), SHA256 rückgelesen identisch; Übergaberegel in CLAUDE.md.
+
+## 2026-12-15 – Phase 0.1 (korrigiert): Ruflo-Integration
+- Auftrag `PHASE_0.1_PRUEFUNG_UND_AUFTRAG.md` aus Drive gelesen. ENTSCHEIDUNG-001: Ruflo verbindlich.
+- Ruflo 3.88.0 projektlokal per `package.json`/`package-lock.json`, MCP-Server in `.mcp.json`.
+- Echter Koordinationstest: 5 headless Claude-Code-Läufe mit Ruflo-MCP (Koordinator, Ersteller, Prüfer ×3). 29 Ruflo-Werkzeugaufrufe. Ruflo-Aufgaben: 2 completed, 2 failed (Schreibrecht des Prüfers fehlte; per `task_retry` wiederholt).
+- Ergebnisdatei und Prüfbericht (BESTANDEN) in `docs/berichte/phase_0.1_ruflo/`.
+- Angezeigter Kostenwert der Läufe gesamt ≈ 2,08 USD (inkl. Vorab-Test 0,19 USD); Abrechnung über die bestehende Claude-Code-Anmeldung, kein zusätzlicher Dienst.
+- Blockiert durch Sicherheitsprüfung: automatische MCP-Freigabe und SessionStart-Hook.
+- Prüfskripte nach `tools/` übernommen und getestet.

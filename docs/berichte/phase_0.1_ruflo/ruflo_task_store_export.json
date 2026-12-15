@@ -1,0 +1,152 @@
+{
+  "tasks": {
+    "task-1797329166754-t9d3uu": {
+      "taskId": "task-1797329166754-t9d3uu",
+      "type": "feature",
+      "description": "ERSTELLUNG: Testpraesentation mit 3 Folien und neutralen Daten nach docs/berichte/phase_0.1_ruflo/ruflo_testpraesentation.pptx",
+      "priority": "normal",
+      "status": "completed",
+      "progress": 100,
+      "assignedTo": [
+        "ersteller"
+      ],
+      "tags": [
+        "phase0.1",
+        "ruflo-test"
+      ],
+      "createdAt": "2026-12-15T10:06:06.754Z",
+      "startedAt": "2026-12-15T10:06:25.830Z",
+      "completedAt": "2026-12-15T10:06:48.513Z",
+      "swarmId": "swarm-1797329162410-yhr4vk",
+      "result": {
+        "path": "docs/berichte/phase_0.1_ruflo/ruflo_testpraesentation.pptx",
+        "slides": 3,
+        "sizeBytes": 29951,
+        "sha256": "94da1e075328ff90b09d848cf9c02e76b9769bfc318f77d17652618a0e5c4005",
+        "verified": "Rückgelesen mit python-pptx 1.0.2: 3 Folien, Inhalte korrekt"
+      }
+    },
+    "task-1797329168102-9edaw2": {
+      "taskId": "task-1797329168102-9edaw2",
+      "type": "review",
+      "description": "PRUEFUNG: erzeugte Datei aus T1 pruefen, Bericht nach docs/berichte/phase_0.1_ruflo/PRUEFBERICHT.md",
+      "priority": "normal",
+      "status": "failed",
+      "progress": 0,
+      "assignedTo": [
+        "pruefer"
+      ],
+      "tags": [
+        "phase0.1",
+        "ruflo-test"
+      ],
+      "createdAt": "2026-12-15T10:06:08.102Z",
+      "startedAt": "2026-12-15T10:07:03.890Z",
+      "completedAt": "2026-12-15T10:07:37.170Z",
+      "swarmId": "swarm-1797329162410-yhr4vk",
+      "result": {
+        "pruefurteilDatei": "BESTANDEN",
+        "berichtGeschrieben": false,
+        "blockade": "Write-Berechtigung für docs/berichte/phase_0.1_ruflo/PRUEFBERICHT.md nicht erteilt",
+        "ist": {
+          "exists": true,
+          "sizeBytes": 29951,
+          "sha256": "94da1e075328ff90b09d848cf9c02e76b9769bfc318f77d17652618a0e5c4005",
+          "slides": 3,
+          "shapesInside": true,
+          "fontSizeSet": false,
+          "pdfConversion": "ok",
+          "pdfPages": 3
+        }
+      }
+    },
+    "task-1797329279963-7dr54c": {
+      "taskId": "task-1797329279963-7dr54c",
+      "type": "review",
+      "description": "PRUEFUNG: erzeugte Datei aus T1 pruefen, Bericht nach docs/berichte/phase_0.1_ruflo/PRUEFBERICHT.md",
+      "priority": "normal",
+      "status": "failed",
+      "progress": 0,
+      "assignedTo": [
+        "pruefer"
+      ],
+      "tags": [
+        "phase0.1",
+        "ruflo-test",
+        "retry-of:task-1797329168102-9edaw2"
+      ],
+      "createdAt": "2026-12-15T10:07:59.963Z",
+      "startedAt": "2026-12-15T10:08:02.774Z",
+      "completedAt": "2026-12-15T10:08:35.773Z",
+      "swarmId": "swarm-1797329162410-yhr4vk",
+      "result": {
+        "pruefurteilDatei": "BESTANDEN",
+        "berichtGeschrieben": false,
+        "blockade": "Write-Berechtigung für docs/berichte/phase_0.1_ruflo/PRUEFBERICHT.md erneut nicht erteilt (Write-Tool abgelehnt)",
+        "ist": {
+          "exists": true,
+          "sizeBytes": 29951,
+          "sha256": "94da1e075328ff90b09d848cf9c02e76b9769bfc318f77d17652618a0e5c4005",
+          "sha256MatchesT1": true,
+          "slides": 3,
+          "texts": [
+            "Ruflo-Testpräsentation",
+            "Beispielwerte / Wert A: 10, Wert B: 20, Wert C: 30",
+            "Ende des Tests"
+          ],
+          "shapesInside": "6/6",
+          "pdfConversion": "ok",
+          "pdfPages": 3,
+          "pdftotext": "alle Folientexte vorhanden"
+        },
+        "previousFailedTask": "task-1797329168102-9edaw2",
+        "creationTask": "task-1797329166754-t9d3uu"
+      }
+    },
+    "task-1797329344071-opf2h0": {
+      "taskId": "task-1797329344071-opf2h0",
+      "type": "review",
+      "description": "PRUEFUNG: erzeugte Datei aus T1 pruefen, Bericht nach docs/berichte/phase_0.1_ruflo/PRUEFBERICHT.md",
+      "priority": "normal",
+      "status": "completed",
+      "progress": 100,
+      "assignedTo": [
+        "pruefer"
+      ],
+      "tags": [
+        "phase0.1",
+        "ruflo-test",
+        "retry-of:task-1797329168102-9edaw2",
+        "retry-of:task-1797329279963-7dr54c"
+      ],
+      "createdAt": "2026-12-15T10:09:04.071Z",
+      "startedAt": "2026-12-15T10:09:07.489Z",
+      "completedAt": "2026-12-15T10:09:42.471Z",
+      "swarmId": "swarm-1797329162410-yhr4vk",
+      "result": {
+        "pruefurteil": "BESTANDEN",
+        "bericht": "docs/berichte/phase_0.1_ruflo/PRUEFBERICHT.md",
+        "berichtSizeBytes": 3232,
+        "berichtSha256": "9aed8e6e69ac618e1546c5976983edcc203e11beaabc4be4d8133695780fdf0d",
+        "berichtRueckgelesen": true,
+        "ist": {
+          "sizeBytes": 29951,
+          "sha256": "94da1e075328ff90b09d848cf9c02e76b9769bfc318f77d17652618a0e5c4005",
+          "sha256MatchesCreationTask": true,
+          "slides": 3,
+          "shapesInside": "6/6",
+          "pdfConversion": "ok",
+          "pdfPages": 3,
+          "pdftotext": "alle Folientexte vorhanden"
+        },
+        "creationTask": "task-1797329166754-t9d3uu",
+        "previousFailedTasks": [
+          "task-1797329168102-9edaw2",
+          "task-1797329279963-7dr54c"
+        ],
+        "previousFailureCause": "Write-Berechtigung für PRUEFBERICHT.md fehlte"
+      }
+    }
+  },
+  "version": "3.0.0"
+}

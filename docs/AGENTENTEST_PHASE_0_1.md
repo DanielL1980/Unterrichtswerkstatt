@@ -1,5 +1,7 @@
 # Phase 0.1 – Praktischer Agenten- und Infrastrukturtest
 
+> **Historischer Befund.** Die Bewertung in Abschnitt 3 ist durch ENTSCHEIDUNG-001 (Ruflo verbindlich) aufgehoben.
+
 Stand: 2026-12-15. Alle Werte stammen aus tatsächlich ausgeführten Befehlen.
 Arbeitsdateien lagen im Sitzungs-Scratchpad (nicht persistent, nicht im Repo).
 

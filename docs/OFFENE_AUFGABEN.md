@@ -10,13 +10,15 @@
 - [ ] TEST-ENTSCHEIDUNG-001 in neuer, unabhängiger Cloud-Sitzung wiederfinden (Prüfanweisung in der Datei).
 - [ ] Merge des Arbeitsbranches nach `main` entscheiden – neue Sitzungen klonen nur `main`.
 - [ ] `npm audit signatures` für Ruflo nicht abschließbar (Host `tuf-repo-cdn.sigstore.dev` blockiert).
-- [ ] Ruflo-Test innerhalb Claude Code (MCP/Hooks) nicht durchgeführt – erfordert Sitzungsneustart mit Ruflo-Konfiguration.
-- [ ] Tokenverbrauch Ruflo nicht gemessen.
+- [x] Ruflo-Test innerhalb Claude Code durchgeführt (headless, MCP) – siehe docs/berichte/phase_0.1_ruflo/.
+- [x] Kosten Ruflo-Testläufe gemessen (Anzeige ≈ 2,08 USD gesamt, 5+1 Läufe).
+- [ ] Ruflo in interaktiver Cloud-Sitzung: MCP-Server `claude-flow` muss bestätigt werden; automatische Freigabe/SessionStart-Hook blockiert – Entscheidung Daniel.
+- [ ] Nach Merge: neue Sitzung prüft TEST-ENTSCHEIDUNG-001 und ENTSCHEIDUNG-001 aus frischem Checkout.
 - [ ] Microsoft-Schriften fehlen (Calibri/Arial ersetzt) – Lizenzfrage klären.
 - [ ] Echte Master-Vorlage (.potx/.pptx) für Erstellungs- und QS-Tests bereitstellen.
 
 ## Nächste Schritte (Vorschlag)
-- [ ] Entscheidung Ruflo: derzeit kein nachgewiesener Mehrwert gegenüber nativen Subagenten.
+- [x] Entscheidung Ruflo: verbindlich (ENTSCHEIDUNG-001).
 - [ ] Projektstruktur festlegen (z. B. `CLAUDE.md`, `.claude/`, Verzeichnisse für Themenkarten/Master/Ausgaben).
 - [ ] Setup-Skript für die Umgebung definieren, sobald Abhängigkeiten feststehen.
 - [ ] Google-Drive-Workflow festlegen (Quellordner, Schreibrechte des Konnektors).

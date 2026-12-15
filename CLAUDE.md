@@ -13,8 +13,22 @@
    „Übergabe an ChatGPT bereit.“
 6. Bei Fehlern wird die konkrete Blockade benannt.
 
+## Agentensystem: Ruflo (verbindlich, siehe docs/entscheidungen/ENTSCHEIDUNG-001_RUFLO_VERBINDLICH.md)
+- Ruflo 3.88.0 ist das verbindliche Agentensystem. Keine Umstellung auf ein anderes Agentensystem
+  und keine Architekturänderung ohne Daniels ausdrückliche Entscheidung.
+- Einbindung: MCP-Server `claude-flow` aus `.mcp.json`; Werkzeuge `mcp__claude-flow__*`.
+- Neue Sitzung: zuerst `npm ci` (installiert Ruflo projektlokal), dann den Projekt-MCP-Server
+  `claude-flow` bestätigen. Headless-Alternative: `claude -p ... --mcp-config .mcp.json --strict-mcp-config`.
+- Koordination über Ruflo-Aufgaben: `task_create` → `task_update` (in_progress) → `task_complete`;
+  Fehlschläge als `failed` markieren und mit `task_retry` wiederholen.
+- Ruflo-Laufzeitdaten (`.claude-flow/`, `.swarm/`) nicht committen.
+
+## Entscheidungen
+- Alle verbindlichen Entscheidungen liegen in `docs/entscheidungen/` und sind zu beachten.
+
 ## Ablage im Repository
 - Berichte: `docs/berichte/`
+- Eigene Prüfskripte: `tools/`
 - Entscheidungen: `docs/entscheidungen/`
 - Status/Protokoll/Aufgaben: `docs/TECHNISCHER_STATUS.md`, `docs/ENTWICKLUNGSPROTOKOLL.md`, `docs/OFFENE_AUFGABEN.md`
 
