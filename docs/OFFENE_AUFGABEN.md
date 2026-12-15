@@ -2,7 +2,7 @@
 
 ## Blockaden / Klärungsbedarf
 - [ ] GitHub-API für `ruvnet/ruflo` gesperrt – bei Bedarf Repo über `add_repo` (read) anbinden.
-- [ ] `www.gesetze-im-internet.de` trotz Freigabe Timeout – erneut testen.
+- [ ] Phase 1: `www.gesetze-im-internet.de`, `www.bundeswehr.de`, `www.man.eu` per Proxy gesperrt (CONNECT 403) – Freigabe Daniel.
 - [ ] Design-Plugins (Figma, Notion, Slack, Asana, Linear, Atlassian, Intercom) scheitern am Proxy – nur freigeben, falls benötigt.
 - [ ] Persistenz zwischen Sitzungen praktisch verifizieren (neue Sitzung starten, Branch/Settings prüfen).
 
@@ -22,3 +22,8 @@
 - [ ] Projektstruktur festlegen (z. B. `CLAUDE.md`, `.claude/`, Verzeichnisse für Themenkarten/Master/Ausgaben).
 - [ ] Setup-Skript für die Umgebung definieren, sobald Abhängigkeiten feststehen.
 - [ ] Google-Drive-Workflow festlegen (Quellordner, Schreibrechte des Konnektors).
+
+## Aus Phase 1 (PHASE_1_BESTAND.md)
+- [ ] Prüfprogramm `pruefe_titelfolie.py` um Master/Layout-Prüfung erweitern (fehlendes Master-Wappen unerkannt).
+- [ ] Schriften Prata, Raleway, BundesSans Office für Rendervorschau bereitstellen (Lizenz prüfen).
+- [ ] Regel für Quellenfeld (Tabulator-Umbruch) festlegen.
