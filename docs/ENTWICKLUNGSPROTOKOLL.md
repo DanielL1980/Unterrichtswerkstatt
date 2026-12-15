@@ -38,3 +38,4 @@ Details: `AGENTENTEST_PHASE_0_1.md`.
 - Angezeigter Kostenwert der Läufe gesamt ≈ 2,08 USD (inkl. Vorab-Test 0,19 USD); Abrechnung über die bestehende Claude-Code-Anmeldung, kein zusätzlicher Dienst.
 - Blockiert durch Sicherheitsprüfung: automatische MCP-Freigabe und SessionStart-Hook.
 - Prüfskripte nach `tools/` übernommen und getestet.
+- PHASE_0.1_RUFLO.md in Drive abgelegt (ID 1CXtvREoQs_z1xZtwsUAW__EDRgBKXZ5y), rückgelesen identisch; PR #1 erstellt.
