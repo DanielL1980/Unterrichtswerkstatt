@@ -28,3 +28,4 @@
 **Nicht ausgeführt:** globale Installation, API-Aufrufe mit Kosten, Freischaltung blockierter Hosts, Ruflo-Integration in Claude Code.
 
 Details: `AGENTENTEST_PHASE_0_1.md`.
+- PHASE_0.1_ABSCHLUSSBERICHT.md in Drive abgelegt (ID 188pxYVlM-I51c3rIlJ3nufQixODaHaql), SHA256 rückgelesen identisch; Übergaberegel in CLAUDE.md.
