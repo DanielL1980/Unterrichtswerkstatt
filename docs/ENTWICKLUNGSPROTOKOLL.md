@@ -39,3 +39,6 @@ Details: `AGENTENTEST_PHASE_0_1.md`.
 - Blockiert durch Sicherheitsprüfung: automatische MCP-Freigabe und SessionStart-Hook.
 - Prüfskripte nach `tools/` übernommen und getestet.
 - PHASE_0.1_RUFLO.md in Drive abgelegt (ID 1CXtvREoQs_z1xZtwsUAW__EDRgBKXZ5y), rückgelesen identisch; PR #1 erstellt.
+
+## 2026-12-15 – Ruflo-Nachweise nach Drive übertragen
+- Auftrag `RUFLO_NACHWEISE.md`: 4 Nachweisdateien aus Commit 28ad1d2 nach Drive, Rücklesen SHA256 identisch, keine Zugangsdaten. Zählweise 26 vs. 29 erläutert in `docs/berichte/RUFLO_NACHWEISE_UEBERTRAGUNG.md`.
