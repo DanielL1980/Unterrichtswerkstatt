@@ -2,7 +2,7 @@
 
 ## Blockaden / Klärungsbedarf
 - [ ] GitHub-API für `ruvnet/ruflo` gesperrt – bei Bedarf Repo über `add_repo` (read) anbinden.
-- [ ] Phase 1: `www.gesetze-im-internet.de`, `www.bundeswehr.de`, `www.man.eu` per Proxy gesperrt (CONNECT 403) – Freigabe Daniel.
+- [x] Phase 1.1: Fachquellen-Hosts in Umgebung „Unterrichtswerkstatt“ freigegeben und getestet (ENTSCHEIDUNG-004).
 - [ ] Design-Plugins (Figma, Notion, Slack, Asana, Linear, Atlassian, Intercom) scheitern am Proxy – nur freigeben, falls benötigt.
 - [ ] Persistenz zwischen Sitzungen praktisch verifizieren (neue Sitzung starten, Branch/Settings prüfen).
 
@@ -24,6 +24,8 @@
 - [ ] Google-Drive-Workflow festlegen (Quellordner, Schreibrechte des Konnektors).
 
 ## Aus Phase 1 (PHASE_1_BESTAND.md)
-- [ ] Prüfprogramm `pruefe_titelfolie.py` um Master/Layout-Prüfung erweitern (fehlendes Master-Wappen unerkannt).
-- [ ] Schriften Prata, Raleway, BundesSans Office für Rendervorschau bereitstellen (Lizenz prüfen).
-- [ ] Regel für Quellenfeld (Tabulator-Umbruch) festlegen.
+- [x] Prüfung v2 (`tools/pruefe_titelfolie_v2.py`) – 19/19 Testfälle wie erwartet.
+- [x] Prata, Raleway (OFL) bereitgestellt. [ ] BundesSans Office: Nutzungsrecht/Quelle durch Daniel klären.
+- [x] Quellenfeld: je Quelle ein Absatz, Kapazität 3 Zeilen, Befund per `tools/pruefe_quellenfeld.py`.
+- [ ] Entscheidung Daniel: Vorgehen bei mehr als 3 Quellen oder zu breiten Quellen (kürzen/aufteilen).
+- [ ] gesetze-im-internet.de: sporadische Verbindungsabbrüche durch Gegenstelle (curl 35) – Abrufe mit Wiederholung.
