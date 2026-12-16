@@ -44,5 +44,5 @@
 
 ## Aus Phase 1.4 (PHASE_1.4_ERGEBNIS.md, PR #6)
 - [ ] Einrichtung Google-OAuth durch Daniel (Ergebnisbericht Abschnitt 4), danach Live-Abnahme L0–L5 in neuer Sitzung.
-- [ ] Erreichbarkeit www.googleapis.com / oauth2.googleapis.com live bestätigen.
+- [x] Erreichbarkeit www.googleapis.com / oauth2.googleapis.com live bestätigt (16.12.2026).
 - [ ] Bildrechte Musterunterrichte: iStock-Wasserzeichen (GS-10 F12/F21), eingescannte Fachbuchgrafiken (ZS C 6.1) – nicht verwenden.
