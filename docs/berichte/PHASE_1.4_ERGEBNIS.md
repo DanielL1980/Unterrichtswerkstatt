@@ -9,7 +9,7 @@ Daniel, Abschnitt 4) und noch nicht freigegebene Erreichbarkeitsprüfung. Kein L
 ## 1. Anschluss Phase 1.3 und ENTSCHEIDUNG-006
 - PR #5 offen, nicht gemergt. ENTSCHEIDUNG-006 dort übernommen (Commit `a17b2fa`): `docs/entscheidungen/ENTSCHEIDUNG-006_FRAGE_UND_ANTWORT.md`,
   Regel in `CLAUDE.md`, Prüfung A2 in `tools/pruefe_masterbindung.py`. Beide Varianten zulässig; keine Folie umgebaut; Master unverändert.
-- Drive-Anbindung laut Auftrag **separat vom aktuellen main** auf Branch `claude/drive-api-phase14` (PR siehe Abschnitt 6).
+- Drive-Anbindung laut Auftrag **separat vom aktuellen main** auf Branch `claude/drive-api-phase14`, PR #6.
 
 ## 2. Ergebnisse
 | Datei | Zweck |
@@ -65,14 +65,14 @@ P1.4-E `task-1797406055140-aghpqc` Übergabe.
 
 ## 6. Git-Stand
 - PR #5 (`claude/bold-carson-pwdhqk`): + `a17b2fa` ENTSCHEIDUNG-006; Statusdateien mit Phase-1.4-Eintrag. Kein Merge.
-- Neuer Branch `claude/drive-api-phase14` ab main `573da71`: Drive-Werkzeuge und Berichte Phase 1.4, eigener PR. Kein Merge.
+- Neuer Branch `claude/drive-api-phase14` ab main `573da71`: Drive-Werkzeuge und Berichte Phase 1.4, PR #6 (`ad92978` ff.). Kein Merge.
 
 ## 7. Nächster Schritt
 Daniel: Einrichtung Abschnitt 4 (Schritte 1–7). Danach in neuer Sitzung Live-Abnahme L0–L5, Nachweise in 09, Bericht ergänzen.
 
 ## Kurzstand
 1. Phase 1.4 Drive-API – lokal/simuliert fertig, Live-Abnahme blockiert (Anmeldung fehlt).
-2. Branches: PR #5 `claude/bold-carson-pwdhqk` (`a17b2fa` ff.), neu `claude/drive-api-phase14` (eigener PR); kein Merge.
+2. Branches: PR #5 `claude/bold-carson-pwdhqk` (`a17b2fa` ff.), neu `claude/drive-api-phase14` PR #6; kein Merge.
 3. Gültig: ENTSCHEIDUNG-001…006, Masterstandard V1.2, Masterbindung Titelfolie, Arbeitsregel Sitzungen.
 4. Erledigt/geprüft: A2-Prüfung (6 Fälle), drive_api 10/10 simuliert, Index-Hash GS-02, Bildsichtung B06/B16/B22.
 5. Dateien: Drive 00 PHASE_1.4_ERGEBNIS.md, 09 Testprotokoll und Testausgaben; GitHub Branches oben.
