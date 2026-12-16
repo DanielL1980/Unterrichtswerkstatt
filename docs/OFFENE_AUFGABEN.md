@@ -2,7 +2,7 @@
 
 ## Blockaden / Klärungsbedarf
 - [ ] GitHub-API für `ruvnet/ruflo` gesperrt – bei Bedarf Repo über `add_repo` (read) anbinden.
-- [ ] `www.gesetze-im-internet.de` trotz Freigabe Timeout – erneut testen.
+- [x] Phase 1.1: Fachquellen-Hosts in Umgebung „Unterrichtswerkstatt“ freigegeben und getestet (ENTSCHEIDUNG-004).
 - [ ] Design-Plugins (Figma, Notion, Slack, Asana, Linear, Atlassian, Intercom) scheitern am Proxy – nur freigeben, falls benötigt.
 - [ ] Persistenz zwischen Sitzungen praktisch verifizieren (neue Sitzung starten, Branch/Settings prüfen).
 
@@ -22,3 +22,10 @@
 - [ ] Projektstruktur festlegen (z. B. `CLAUDE.md`, `.claude/`, Verzeichnisse für Themenkarten/Master/Ausgaben).
 - [ ] Setup-Skript für die Umgebung definieren, sobald Abhängigkeiten feststehen.
 - [ ] Google-Drive-Workflow festlegen (Quellordner, Schreibrechte des Konnektors).
+
+## Aus Phase 1 (PHASE_1_BESTAND.md)
+- [x] Prüfung v2 (`tools/pruefe_titelfolie_v2.py`) – 19/19 Testfälle wie erwartet.
+- [x] Prata, Raleway (OFL) bereitgestellt. [ ] BundesSans Office: Nutzungsrecht/Quelle durch Daniel klären.
+- [x] Quellenfeld: je Quelle ein Absatz, Kapazität 3 Zeilen, Befund per `tools/pruefe_quellenfeld.py`.
+- [ ] Entscheidung Daniel: Vorgehen bei mehr als 3 Quellen oder zu breiten Quellen (kürzen/aufteilen).
+- [ ] gesetze-im-internet.de: sporadische Verbindungsabbrüche durch Gegenstelle (curl 35) – Abrufe mit Wiederholung.

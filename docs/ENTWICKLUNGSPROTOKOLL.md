@@ -42,3 +42,15 @@ Details: `AGENTENTEST_PHASE_0_1.md`.
 
 ## 2026-12-15 – Ruflo-Nachweise nach Drive übertragen
 - Auftrag `RUFLO_NACHWEISE.md`: 4 Nachweisdateien aus Commit 28ad1d2 nach Drive, Rücklesen SHA256 identisch, keine Zugangsdaten. Zählweise 26 vs. 29 erläutert in `docs/berichte/RUFLO_NACHWEISE_UEBERTRAGUNG.md`.
+
+## 2026-12-15 – Phase 1: Bestandsaufnahme
+- Auftrag `PHASE_1_AUFTRAG.md` aus Drive. origin/main `06216d7` (PR 2) geprüft, Ruflo 3.88.0 automatisch bereitgestellt, `task_summary` ohne Dialog.
+- Netzwerk: gesetze-im-internet.de, bundeswehr.de, man.eu per Proxy gesperrt.
+- Titelfolie, PDF, Prüfprogramm: SHA256 bestätigt; Tests T1–T4, Gegenprobe Master-Wappen nicht erkannt.
+- ENTSCHEIDUNG-003 (Gestaltung Titelfolie v1), `tools/titelfolie_gegenpruefung.py`, Bericht `docs/berichte/PHASE_1_BESTAND.md`.
+
+## 2026-12-15 – Phase 1.1: sechs genehmigte Maßnahmen
+- Auftrag `PHASE_1.1_AUFTRAG.md`. Hosts gesetze-im-internet.de, bundeswehr.de, man.eu in Umgebung „Unterrichtswerkstatt“ ergänzt; alle 6 URLs mit Inhalt gelesen.
+- `tools/pruefe_titelfolie_v2.py`, `tools/pruefe_quellenfeld.py`, `tools/titelfolie_testfaelle_v2.py`, `tools/schriften_bereitstellen.sh`.
+- Prata/Raleway (OFL) für die Vorschau; BundesSans Office ohne belegte Rechte → Ersatzschrift.
+- ENTSCHEIDUNG-004, `docs/berichte/TESTPROTOKOLL_PHASE_1.1.md`, `docs/berichte/PHASE_1.1_ERGEBNIS.md`.
