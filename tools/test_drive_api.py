@@ -319,5 +319,22 @@ class DriveTests(unittest.TestCase):
         self.assertEqual([x['schritt'] for x in prot['schritte']], ['L0', 'L1', 'L2', 'L3', 'L4', 'L5'])
 
 
+    def test_11_proxy_anmeldung(self):
+        """DRIVE_AUTH=proxy: Platzhalter wird gesendet (im Nachbau als gültig behandelt), 401 → klare Meldung, kein Refresh."""
+        os.environ['DRIVE_AUTH'] = 'proxy'
+        try:
+            self.nb.gueltig.add('platzhalter-proxy-ersetzt')
+            self.lege_an('px', b'proxy-test')
+            erg = self.drive().download('px', self.tmp / 'px.bin')
+            self.assertEqual(erg['bytes'], 10)
+            token_vorher = self.nb.zaehler['token']
+            self.nb.gueltig.discard('platzhalter-proxy-ersetzt')
+            with self.assertRaisesRegex(drive_api.DriveFehler, 'Kurzzeit-Token abgelaufen'):
+                self.drive().meta('px')
+            self.assertEqual(self.nb.zaehler['token'], token_vorher)
+        finally:
+            os.environ.pop('DRIVE_AUTH')
+
+
 if __name__ == '__main__':
     unittest.main(verbosity=2 if '-v' in sys.argv else 1, argv=[sys.argv[0]])

@@ -21,6 +21,9 @@ Verfahren (Google-Dokumentation manage-downloads / manage-uploads):
             429, 5xx, Verbindungsabbruch → Wiederholung mit exponentieller Wartezeit.
 
 Anmeldung (keine Zugangsdaten in Git, Chat oder Protokollen):
+  DRIVE_AUTH=proxy                           empfohlen (Nachprüfung 1.4): Kurzzeit-Token als Netzwerk-Secret der Umgebung für
+                                             www.googleapis.com; der Proxy setzt den Authorization-Kopf ein, die Sitzung
+                                             sieht das Token nie. Keine Erneuerung möglich – nach Ablauf neues Token hinterlegen.
   DRIVE_ACCESS_TOKEN                         kurzlebiges OAuth-Zugriffstoken, oder
   DRIVE_OAUTH_CLIENT_ID, DRIVE_OAUTH_CLIENT_SECRET, DRIVE_OAUTH_REFRESH_TOKEN   (Erneuerung über oauth2.googleapis.com)
   Erforderliche Bereiche: drive.readonly (Altbestand nur lesen) und drive.file (nur selbst angelegte Dateien schreiben).
@@ -53,6 +56,10 @@ def log(msg):
 class Anmeldung:
     def __init__(self, session):
         self.s = session
+        self.proxy = os.environ.get('DRIVE_AUTH') == 'proxy'
+        if self.proxy:
+            self.token, self.rt = 'platzhalter-proxy-ersetzt', None
+            return
         self.token = os.environ.get('DRIVE_ACCESS_TOKEN')
         self.cid = os.environ.get('DRIVE_OAUTH_CLIENT_ID')
         self.csec = os.environ.get('DRIVE_OAUTH_CLIENT_SECRET')
@@ -64,6 +71,9 @@ class Anmeldung:
             self.erneuern()
 
     def erneuern(self):
+        if self.proxy:
+            raise DriveFehler('Kurzzeit-Token abgelaufen oder nicht hinterlegt (DRIVE_AUTH=proxy): neues Zugriffstoken als '
+                              'Netzwerk-Secret für www.googleapis.com hinterlegen und erneut starten.')
         if not self.rt:
             raise DriveFehler('Zugriffstoken abgelaufen oder ungültig; kein Refresh-Token für eine Erneuerung vorhanden.')
         r = self.s.post(TOKEN_URL, data={'client_id': self.cid, 'client_secret': self.csec,
