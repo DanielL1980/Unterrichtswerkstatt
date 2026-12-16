@@ -12,6 +12,10 @@ Prüft gegen die verbindliche Titelfolie (Klarstellung Daniel 16.12.2026):
   L2 Kein Textüberlauf: gerenderte Wortboxen (pdftotext -bbox) liegen in ihrer Form und im Folienbereich.
   L3 Keine Überlappung zwischen Textformen/Bildern auf derselben Folie (Folie 1 ausgenommen).
   A1 Animationen: jede spTgt-ID existiert auf der Folie; Klickfolge wird ausgegeben.
+  A2 Lernerfolgskontrolle (ENTSCHEIDUNG-006): Stehen Frage und Antwort/Lösung auf einer Folie (Form, deren Name oder Text
+     mit „Frage“ bzw. „Antwort“/„Lösung“ beginnt), muss die Antwort per nativem Eingangseffekt auf einem eigenen Klick
+     erscheinen – nicht von Anfang an sichtbar, nicht mit/nach einem anderen Effekt automatisch, nicht im Klick der Frage.
+     Getrennte Frage- und Lösungsfolien sind ebenso zulässig und werden nicht beanstandet.
 Exit 0 = ohne Befund, 1 = Befunde. Keine fachliche oder gestalterische Freigabe.
 """
 import hashlib, json, posixpath, re, subprocess, sys, tempfile, zipfile
@@ -150,6 +154,30 @@ def main():
                     seq.append({'klick': klick, 'ausloeser': c.get('nodeType'), 'klasse': c.get('presetClass'),
                                 'preset': c.get('presetID'), 'form': names.get(t)})
             f['animation'] = seq
+        # A2 Frage und Antwort auf einer Folie (ENTSCHEIDUNG-006)
+        def rolle(s_):
+            for n_ in (s_['name'].lower(), s_['text'].strip().lower()):
+                if n_.startswith(('antwort', 'lösung', 'loesung')):
+                    return 'antwort'
+                if n_.startswith('frage'):
+                    return 'frage'
+            return None
+        fr = [s_ for s_ in shp if rolle(s_) == 'frage']; an = [s_ for s_ in shp if rolle(s_) == 'antwort']
+        if fr and an:
+            eing = {}
+            for e_ in f.get('animation', []):
+                if e_['klasse'] == 'entr' and e_['form'] not in eing:
+                    eing[e_['form']] = e_
+            kf = max((eing[q['name']]['klick'] if q['name'] in eing else 0) for q in fr)
+            for a2 in an:
+                e_ = eing.get(a2['name'])
+                if e_ is None:
+                    err.append('A2: Folie %d: Antwort „%s“ ist von Anfang an sichtbar (kein Eingangseffekt)' % (i, a2['name']))
+                elif e_['ausloeser'] != 'clickEffect':
+                    err.append('A2: Folie %d: Antwort „%s“ erscheint automatisch (%s) statt auf eigenen Klick' % (i, a2['name'], e_['ausloeser']))
+                elif e_['klick'] <= kf:
+                    err.append('A2: Folie %d: Antwort „%s“ erscheint nicht nach der Frage (Klick %d, Frage Klick %d)' % (i, a2['name'], e_['klick'], kf))
+            f['frage_antwort'] = 'gemeinsame Folie'
         info['folien'].append(f)
     if '--json' in sys.argv:
         print(json.dumps({'befunde': err, **info}, ensure_ascii=False, indent=1))

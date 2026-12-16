@@ -42,3 +42,15 @@ Prata/Raleway eingebettet bzw. lokal vorhanden. Vorschau-PDF SHA256 `d56b8e0e…
 ## 6. Verworfener Entwurf
 Erster Entwurf auf Basis „Master PPT_Vorlage KfAusbZ PDM.pptx“ (zweiter Master, Skalierung 4/3) nach Klarstellung
 vom 16.12.2026 verworfen, nicht abgelegt, Werkzeug `master_import.py` entfernt.
+
+## 7. Nachtrag 16.12.2026 – Prüfung A2 (ENTSCHEIDUNG-006)
+`pruefe_masterbindung.py` um A2 erweitert (Frage und Antwort auf einer Folie: Antwort mit eigenem Klick-Eingangseffekt).
+| Fall | Datei | Ergebnis |
+|---|---|---|
+| Muster Phase 1.3 (Fall → Klick 1 Frage → Klick 2 Antwort) | unverändert | Exit 0 |
+| V1 getrennte Frage-/Lösungsfolie | Antwort auf eigene Folie 6 | Exit 0 |
+| V2 Frage von Anfang an sichtbar, Antwort Klick 1 | Effekt der Frage entfernt | Exit 0 |
+| N3 Antwort ohne Animation | Timing entfernt | Exit 1: A2 von Anfang an sichtbar |
+| N4 Antwort „mit vorherigem“ im Klick der Frage | nodeType withEffect | Exit 1: A2 automatisch |
+| N5 Antwort „nach vorherigem“ | nodeType afterEffect | Exit 1: A2 automatisch |
+Keine Folie des Musters umgebaut. Wiedergabe in PowerPoint weiterhin durch Daniel zu testen.

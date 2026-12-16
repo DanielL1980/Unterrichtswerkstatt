@@ -53,6 +53,10 @@ Quelle: Drive 00 `PHASE_1.3_AUFTRAG.md` und `ARBEITSREGEL_SITZUNGEN_UND_UEBERGAB
 - Vor Übergabe: Master und Layoutzuordnung jeder Folie mit der Referenz vergleichen; Rendering auf verdeckte
   Masterelemente und weiße Ersatzflächen prüfen (`tools/pruefe_masterbindung.py`).
 
+- Lernerfolgskontrollen (ENTSCHEIDUNG-006): Frage und Lösung auf getrennten Folien **oder** gemeinsam auf einer Folie.
+  Gemeinsam: Antwort zunächst verborgen, eigener Klick mit nativer Eingangsanimation (Frage sichtbar oder vorher eingeblendet),
+  keine automatische Vorwegnahme. Prüfung A2 in `tools/pruefe_masterbindung.py`. Keine Folie allein wegen der Variante umbauen.
+
 ## Sitzungen, Kontext und Übergaben (Arbeitsregel ab Phase 1.3)
 - Nach gemergtem Arbeitspaket neue Sitzung; bei laufender Arbeit in der Sitzung bleiben; nach Unterbrechung zuerst
   letzten gesicherten Stand prüfen (Arbeitsbranch, nie ungeprüft auf main neu beginnen).
