@@ -64,3 +64,7 @@ Details: `AGENTENTEST_PHASE_0_1.md`.
 - Masterbindung und Arbeitsregel in CLAUDE.md (`72884cb`); PDM-Entwurf verworfen.
 - Neue Werkzeuge: `muster_phase13.py`, `pruefe_masterbindung.py` (Negativtests N1/N2 wie erwartet).
 - Muster 7 Folien: pruefe_unterricht Exit 0, pruefe_masterbindung Exit 0. Bericht `docs/berichte/PHASE_1.3_ERGEBNIS.md`.
+
+## 2026-12-16 – Phase 1.4: ENTSCHEIDUNG-006 und Drive-API-Client
+- ENTSCHEIDUNG-006 (Frage und Antwort) in CLAUDE.md und Prüfung A2 (`a17b2fa`, PR #5).
+- Drive-API-Client separat ab main: Branch `claude/drive-api-phase14`, PR #6; 10/10 simuliert; Live-Abnahme offen (Anmeldung fehlt).
