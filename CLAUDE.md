@@ -30,6 +30,17 @@
 ## Entscheidungen
 - Alle verbindlichen Entscheidungen liegen in `docs/entscheidungen/` und sind zu beachten.
 
+## Unterrichtserstellung und -prüfung (ENTSCHEIDUNG-003/-004/-005, verbindlich)
+- Verbindliche Titelfolie (Drive 06) unverändert verwenden; nur Thema, Untertitel, Klasse/Dauer, Titelquellen, Leitung anpassen.
+- Titelquellen: höchstens 3 kurze Zeilen, je Quelle ein Absatz, nur Hauptquellen, keine Auffüllung;
+  bei Platzmangel Kurzbeleg oder Quelle nur im Schlussverzeichnis. Schriftgröße/Feld/Master nie ändern.
+- Jeder Unterricht endet mit vollständigem „Quellenverzeichnis“ (Titelgrundlagen als Vollbeleg + alle Fachquellen),
+  bei Bedarf mehrere Schlussfolien. Keine Quelle aus Platzgründen weglassen.
+- Quellenliste je Unterricht als JSON (Hauptquellen mit Kurz-/Vollbeleg, Fachquellen) führen.
+- Vor Übergabe: `python3 tools/pruefe_unterricht.py Unterricht.pptx quellen.json Referenz.pptx` → Exit 0 erforderlich.
+- Vorschau nur mit `tools/vorschau_rendern.py` (Ersatzschrift Inter für BundesSans Office außerhalb der Folie gekennzeichnet).
+- Keine Freigabe vorwegnehmen: Sichtprüfung in PowerPoint und Freigabe durch Daniel.
+
 ## Ablage im Repository
 - Berichte: `docs/berichte/`
 - Eigene Prüfskripte: `tools/`

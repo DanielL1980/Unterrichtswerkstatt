@@ -54,3 +54,8 @@ Details: `AGENTENTEST_PHASE_0_1.md`.
 - `tools/pruefe_titelfolie_v2.py`, `tools/pruefe_quellenfeld.py`, `tools/titelfolie_testfaelle_v2.py`, `tools/schriften_bereitstellen.sh`.
 - Prata/Raleway (OFL) für die Vorschau; BundesSans Office ohne belegte Rechte → Ersatzschrift.
 - ENTSCHEIDUNG-004, `docs/berichte/TESTPROTOKOLL_PHASE_1.1.md`, `docs/berichte/PHASE_1.1_ERGEBNIS.md`.
+
+## 2026-12-16 – Phase 1.2: ENTSCHEIDUNG-005
+- PR #3 gemergt (`a0eb321`); Arbeitsbranch auf main neu aufgesetzt.
+- ENTSCHEIDUNG-005; Regeln in CLAUDE.md. Neue Werkzeuge: `pruefe_quellenverzeichnis.py`, `pruefe_unterricht.py`, `vorschau_rendern.py`, `unterricht_testfaelle_v3.py`; `pruefe_quellenfeld.py` mit 3-Zeilen-Regel.
+- Tests 13/13 wie erwartet, Regression Phase 1.1 19/19. Bericht `docs/berichte/PHASE_1.2_ERGEBNIS.md`.

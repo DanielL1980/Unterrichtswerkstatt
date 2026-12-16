@@ -3,11 +3,13 @@
 Aufruf: python3 pruefe_quellenfeld.py Unterricht.pptx
 Geometrie aus der verbindlichen Titelfolie (ENTSCHEIDUNG-003/-004): Quellenfeld x=2314089, y=3394915,
 cx=4629551, cy=703384 EMU; Leitung y=4708739 EMU; Lkw-Bild links x=8372403 EMU.
-Befunde: Überlauf unter/rechts des Feldes, Überdeckung der Leitungsangabe, Hineinragen ins Lkw-Bild.
+Befunde: mehr als 3 Titelzeilen/Absätze (ENTSCHEIDUNG-005), Überlauf unter/rechts des Feldes,
+Überdeckung der Leitungsangabe, Hineinragen ins Lkw-Bild.
 Es werden keine Quellen entfernt und keine Schrift verkleinert. Exit 0 = passt, 1 = Platzmangel, 2 = nicht messbar.
 Hinweis: Messung mit den installierten Schriften (tools/schriften_bereitstellen.sh), BundesSans betrifft das Feld nicht.
 """
-import re, subprocess, sys, tempfile
+import re, subprocess, sys, tempfile, zipfile
+from lxml import etree
 from pathlib import Path
 
 E = 12700.0
@@ -30,8 +32,32 @@ def measure(pdf):
                 feld_unten=round(FY1, 1), feld_rechts=round(FX1, 1), leitung_oben=round(ly, 1), lkw_links=round(LKW_X, 1))
 
 
+MAX_ZEILEN = 3
+NS = {'a': 'http://schemas.openxmlformats.org/drawingml/2006/main',
+      'p': 'http://schemas.openxmlformats.org/presentationml/2006/main'}
+
+
+def source_paragraphs(pptx):
+    """Absätze mit Text im Quellenfeld (Folie 1, Textfeld an Position x=2314089, y=3394915)."""
+    with zipfile.ZipFile(pptx) as z:
+        root = etree.fromstring(z.read('ppt/slides/slide1.xml'))
+    for sp in root.iter('{%s}sp' % NS['p']):
+        off = sp.find('p:spPr/a:xfrm/a:off', NS)
+        if off is not None and off.get('x') == '2314089' and off.get('y') == '3394915':
+            return [''.join(t.text or '' for t in p.iter('{%s}t' % NS['a'])).strip()
+                    for p in sp.iter('{%s}p' % NS['a'])
+                    if ''.join(t.text or '' for t in p.iter('{%s}t' % NS['a'])).strip()]
+    return None
+
+
 def findings(m):
     f = []
+    if m.get('absaetze') is None:
+        f.append('Quellenfeld an Originalposition nicht gefunden')
+    elif m['absaetze'] > MAX_ZEILEN:
+        f.append('%d Titelquellen-Absätze – höchstens %d zulässig' % (m['absaetze'], MAX_ZEILEN))
+    if m['zeilen'] > MAX_ZEILEN:
+        f.append('%d gerenderte Titelzeilen – höchstens %d zulässig' % (m['zeilen'], MAX_ZEILEN))
     if m['unterkante'] > m['feld_unten'] + 0.5:
         f.append('Quellen laufen %.1f pt unter das Quellenfeld hinaus' % (m['unterkante'] - m['feld_unten']))
     if m['unterkante'] > m['leitung_oben']:
@@ -49,6 +75,9 @@ def main():
         subprocess.run(['soffice', '--headless', '--convert-to', 'pdf', '--outdir', td, str(src)], capture_output=True, timeout=300)
         pdf = Path(td) / (src.stem + '.pdf')
         m = measure(pdf) if pdf.exists() else None
+    if m is not None:
+        paras = source_paragraphs(src)
+        m['absaetze'] = len(paras) if paras is not None else None
     if m is None:
         print('Quellenfeld nicht messbar (Rendern fehlgeschlagen oder Text „Quellen“/„Leitung“ fehlt).'); sys.exit(2)
     f = findings(m)

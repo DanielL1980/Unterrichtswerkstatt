@@ -25,7 +25,13 @@
 
 ## Aus Phase 1 (PHASE_1_BESTAND.md)
 - [x] Prüfung v2 (`tools/pruefe_titelfolie_v2.py`) – 19/19 Testfälle wie erwartet.
-- [x] Prata, Raleway (OFL) bereitgestellt. [ ] BundesSans Office: Nutzungsrecht/Quelle durch Daniel klären.
+- [x] Prata, Raleway (OFL) bereitgestellt; BundesSans Office in der Vorschau durch Inter ersetzt und gekennzeichnet (ENTSCHEIDUNG-005).
 - [x] Quellenfeld: je Quelle ein Absatz, Kapazität 3 Zeilen, Befund per `tools/pruefe_quellenfeld.py`.
-- [ ] Entscheidung Daniel: Vorgehen bei mehr als 3 Quellen oder zu breiten Quellen (kürzen/aufteilen).
+- [x] Titelquellen ≤ 3 Hauptquellen, Kurzbeleg oder nur im Schlussverzeichnis (ENTSCHEIDUNG-005).
 - [ ] gesetze-im-internet.de: sporadische Verbindungsabbrüche durch Gegenstelle (curl 35) – Abrufe mit Wiederholung.
+
+## Aus Phase 1.2 (PHASE_1.2_ERGEBNIS.md)
+- [ ] Sichtprüfung der Arbeitskopie B02 in PowerPoint durch Daniel (Folien 1–4).
+- [ ] Gestaltung von Inhalts- und Schlussfolien (Quellenverzeichnis) verbindlich festlegen – Testfolien sind nur Platzhalter.
+- [ ] Zitierform der Vollbelege (Reihenfolge, Stand/Fassung, Abrufdatum) festlegen.
+- [ ] Platzprüfung für Schlussfolien (Überlauf bei langen Einträgen) ergänzen, sobald deren Gestaltung feststeht.
