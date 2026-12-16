@@ -3,8 +3,8 @@
 Stand 16.12.2026 · Grundlagen: `PHASE_1.4_AUFTRAG.md` (Drive 00, SHA256 `af48eafd…ce97`),
 `ENTSCHEIDUNG-006_FRAGE_UND_ANTWORT.md` (SHA256 `bb32cda1…5944`), Arbeitsregel Sitzungen und Übergaben.
 
-**Status: Entwicklung lokal fertig und simuliert geprüft. Live-Abnahme blockiert – fehlende Anmeldung (Einrichtung durch
-Daniel, Abschnitt 4) und noch nicht freigegebene Erreichbarkeitsprüfung. Kein Live-Erfolg gemeldet.**
+**Status: Entwicklung lokal fertig und simuliert geprüft. Google-API-Endpunkte live erreichbar (ohne Anmeldung geprüft). Live-Abnahme blockiert – fehlende Anmeldung
+(Einrichtung durch Daniel, Abschnitt 4). Kein Live-Erfolg gemeldet.**
 
 ## 1. Anschluss Phase 1.3 und ENTSCHEIDUNG-006
 - PR #5 offen, nicht gemergt. ENTSCHEIDUNG-006 dort übernommen (Commit `a17b2fa`): `docs/entscheidungen/ENTSCHEIDUNG-006_FRAGE_UND_ANTWORT.md`,
@@ -28,7 +28,7 @@ sind damit technisch nicht überschreibbar. Keine öffentlichen Links, keine Zug
 |---|---|
 | Lokal | A2-Prüfung: Muster, V1, V2 Exit 0; N3–N5 Exit 1. Syntaxprüfung aller neuen Werkzeuge |
 | Simuliert | `test_drive_api.py` 10/10 OK (Unterbrechung/Fortsetzung Up- und Download, Token- und Sitzungsablauf, 403/404, kein Überschreiben, Prüfsummen, keine Geheimnisse, Abnahmeskript) |
-| Live | **nicht durchgeführt.** Erreichbarkeits- und Anmeldeprüfung vom Auto-Modus blockiert (Freigabe durch Daniel ausstehend); keine API-Anmeldung eingerichtet |
+| Live | Erreichbarkeit: googleapis.com-Endpunkte antworten (401/405/404/302), drive.google.com gesperrt (nicht nötig). Anmeldung: keine nutzbare; `CLOUDSDK_AUTH_ACCESS_TOKEN` unbekannter Herkunft nicht verwendet. **Übertragungen nicht durchgeführt** |
 Folienindex: Hash GS-02 stimmt mit Phase-1.3-Wert überein. Bildsichtung B06/B16/B22: iStock-Wasserzeichen (GS-10 F12, F21),
 eingescannte Fachbuchgrafiken (ZS C 6.1 F5–F9), Herkunft übriger Bilder unbelegt – Details im Testprotokoll.
 
@@ -55,11 +55,10 @@ Einmalig, ca. 20 Minuten. Werte nie in Chat, Git oder Dokumente kopieren.
 7. **Neue Sitzung** starten (Variablen gelten erst dann) und Claude beauftragen: „Phase 1.4 Live-Abnahme ausführen“.
    Claude führt dann `python3 tools/drive_api.py anmeldung` und `python3 tools/abnahme_drive_api.py <Arbeitsordner>` aus.
 8. **Widerruf jederzeit:** myaccount.google.com → Sicherheit → Drittanbieter-Apps → „Unterrichtswerkstatt“ → Zugriff entfernen.
-Zusätzlich bei Rückfrage am Ende dieser Sitzung: Erreichbarkeitsprüfung der Google-Endpunkte freigeben.
-Eine Freischaltung weiterer Hosts ist nach der Netzrichtlinie (`*.googleapis.com` erlaubt) voraussichtlich nicht nötig – live unbestätigt.
+Netzfreischaltungen sind nicht nötig (live bestätigt: googleapis.com erreichbar).
 
 ## 5. Ruflo-Aufgaben
-P1.4-A `task-1797406055055-revub7` erledigt · P1.4-B `task-1797406055092-ovpstr` offen (blockiert: Freigabe/Anmeldung) ·
+P1.4-A `task-1797406055055-revub7` erledigt · P1.4-B `task-1797406055092-ovpstr` Netz geprüft, Anmeldung fehlt (failed, Wiederholung nach Einrichtung) ·
 P1.4-C `task-1797406055107-qsuaan` erledigt · P1.4-D `task-1797406055122-ytc7u4` erledigt (Index/Bildsichtung; Live-Abnahme offen) ·
 P1.4-E `task-1797406055140-aghpqc` Übergabe.
 
@@ -76,6 +75,6 @@ Daniel: Einrichtung Abschnitt 4 (Schritte 1–7). Danach in neuer Sitzung Live-A
 3. Gültig: ENTSCHEIDUNG-001…006, Masterstandard V1.2, Masterbindung Titelfolie, Arbeitsregel Sitzungen.
 4. Erledigt/geprüft: A2-Prüfung (6 Fälle), drive_api 10/10 simuliert, Index-Hash GS-02, Bildsichtung B06/B16/B22.
 5. Dateien: Drive 00 PHASE_1.4_ERGEBNIS.md, 09 Testprotokoll und Testausgaben; GitHub Branches oben.
-6. Offen: keine API-Anmeldung; Erreichbarkeitsprüfung nicht freigegeben; keine Live-Übertragung.
+6. Offen: keine API-Anmeldung; keine Live-Übertragung. Netz geprüft: ausreichend.
 7. Nächster Schritt: Einrichtung Abschnitt 4, dann Live-Abnahme in neuer Sitzung.
 8. Daniels Prüfauftrag: Einrichtung Abschnitt 4; weiterhin Phase-1.3-Muster Folie 5 (Animation) in PowerPoint.

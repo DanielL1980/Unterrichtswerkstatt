@@ -34,10 +34,11 @@ Der Nachbau ersetzt keinen Live-Test.
 ## 3. Live
 | Prüfung | Ergebnis |
 |---|---|
-| Erreichbarkeit www.googleapis.com / oauth2.googleapis.com aus der Umgebung | **nicht geprüft** – Prüfaufruf (Endpunkte und vorhandene Anmeldequellen) vom Auto-Modus der Sitzung blockiert, wartet auf Daniels Freigabe |
+| Erreichbarkeit (nach Daniels Freigabe, ohne Anmeldung) | www.googleapis.com/drive/v3/about **401** (API erreichbar, Anmeldung fehlt) · upload/drive/v3/files **405** auf GET (erreichbar) · content.googleapis.com **401** · oauth2.googleapis.com/token **404** auf GET (erreichbar, erwartet POST) · accounts.google.com **302** · drive.google.com **gesperrt** (Proxy 403, für API nicht nötig) |
+| Vorhandene Anmeldequellen | kein gcloud-Konto, keine Application-Default-Credentials, kein Metadatendienst. Gesetzt: `CLOUDSDK_AUTH_ACCESS_TOKEN` – Herkunft und Bereich unbekannt, nicht von Daniel für Drive freigegeben, **nicht verwendet** |
 | Autorisierte Anmeldung für die Drive-API | **nicht vorhanden/nicht geprüft** – Claude-Drive-Konnektor ist kein API-Zugang; keine eigene OAuth-Anmeldung eingerichtet |
 | Abnahme L0–L5 (25 MiB Upload mit Unterbrechung, Rücklesen, B22-Download mit Hash) | **nicht durchgeführt** – kein Live-Erfolg gemeldet |
-Netzrichtlinie der Umgebung listet `*.googleapis.com` als erlaubt; `accounts.google.com` wird nur auf Daniels Rechner benötigt.
+Ergebnis: Netzwerk für die Drive-API ausreichend, keine Freischaltung nötig. Es fehlt nur die autorisierte Anmeldung.
 
 ## 4. Folienindex und Bildübersichten (Ordner 09, ChatGPT) – Auswertung
 - `P13_Folienindex.md` (SHA256 `c6098ad1…edcc`): 20 Originale, 459 Folien, je Datei Drive-ID und SHA-256.
