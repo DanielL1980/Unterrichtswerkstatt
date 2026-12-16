@@ -41,6 +41,28 @@
 - Vorschau nur mit `tools/vorschau_rendern.py` (Ersatzschrift Inter für BundesSans Office außerhalb der Folie gekennzeichnet).
 - Keine Freigabe vorwegnehmen: Sichtprüfung in PowerPoint und Freigabe durch Daniel.
 
+## Masterstandard auf allen Folien (Daniel, 16.12.2026 – verbindlich, auch für Folgeaufträge)
+Quelle: Drive 00 `PHASE_1.3_AUFTRAG.md` und `ARBEITSREGEL_SITZUNGEN_UND_UEBERGABEN.md`; Ablage `docs/entscheidungen/ARBEITSREGEL_SITZUNGEN_UND_UEBERGABEN.md`.
+- Maßgeblich für **sämtliche Folien** ist der Master von `01_Verbindliche_Titelfolie_KfAusbZ_Potsdam.pptx` (06, ID `1dxopyHNACK6gh76xnm2_ZqMZqgMefhKl`).
+  Master, Layouts, Hintergrund, Wappen, Kopf-/Fußbereich, Typografie, Grundstruktur nicht ändern oder verdecken.
+  Titelspezifische Elemente bleiben auf dem Titel.
+- „Master PPT_Vorlage KfAusbZ PDM.pptx“ (beide Kopien) ist als Gestaltungsgrundlage **ausgeschlossen**.
+  Keine weißen Ersatzhintergründe, keine alten Designvarianten.
+- Die 20 Musterunterrichte nur für: Folienreihenfolge (Abfolge im Unterricht), Einzelbilder mit Herkunftsnachweis,
+  grobe Ideen für Lernerfolgskontrollen, Klickfolgen. Keine Folien, Layouts, Designs, Texte oder Prüfaufgaben importieren.
+- Vor Übergabe: Master und Layoutzuordnung jeder Folie mit der Referenz vergleichen; Rendering auf verdeckte
+  Masterelemente und weiße Ersatzflächen prüfen (`tools/pruefe_masterbindung.py`).
+
+## Sitzungen, Kontext und Übergaben (Arbeitsregel ab Phase 1.3)
+- Nach gemergtem Arbeitspaket neue Sitzung; bei laufender Arbeit in der Sitzung bleiben; nach Unterbrechung zuerst
+  letzten gesicherten Stand prüfen (Arbeitsbranch, nie ungeprüft auf main neu beginnen).
+- Beim Start nur aktuellen Auftrag, letzten Kurzstand und benötigte Entscheidungen laden.
+- Durchgeführte Analysen dauerhaft in `docs/berichte/` ablegen und wiederverwenden; keine wiederholten Vollanalysen.
+  Ruflo bleibt verbindlich, Agenten nur aufgabenbezogen; große Ausgaben in Dateien.
+- Kurzstand (≤ 10 Zeilen: Phase/Status, Branch/Commit, Entscheidungen, Erledigt, Dateien/Links, Fehler/Zugriff,
+  nächster Schritt, Daniels Prüfauftrag) am Berichtsende bzw. vor Unterbrechung in `docs/KURZSTAND.md`.
+  „Gesichert“ nur nach Rücklesen auf GitHub oder in Drive.
+
 ## Ablage im Repository
 - Berichte: `docs/berichte/`
 - Eigene Prüfskripte: `tools/`
