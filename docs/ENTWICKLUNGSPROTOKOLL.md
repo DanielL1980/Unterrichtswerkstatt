@@ -59,3 +59,8 @@ Details: `AGENTENTEST_PHASE_0_1.md`.
 - PR #3 gemergt (`a0eb321`); Arbeitsbranch auf main neu aufgesetzt.
 - ENTSCHEIDUNG-005; Regeln in CLAUDE.md. Neue Werkzeuge: `pruefe_quellenverzeichnis.py`, `pruefe_unterricht.py`, `vorschau_rendern.py`, `unterricht_testfaelle_v3.py`; `pruefe_quellenfeld.py` mit 3-Zeilen-Regel.
 - Tests 13/13 wie erwartet, Regression Phase 1.1 19/19. Bericht `docs/berichte/PHASE_1.2_ERGEBNIS.md`.
+
+## 2026-12-16 – Phase 1.3: Muster-PPTX im Titelmaster
+- Masterbindung und Arbeitsregel in CLAUDE.md (`72884cb`); PDM-Entwurf verworfen.
+- Neue Werkzeuge: `muster_phase13.py`, `pruefe_masterbindung.py` (Negativtests N1/N2 wie erwartet).
+- Muster 7 Folien: pruefe_unterricht Exit 0, pruefe_masterbindung Exit 0. Bericht `docs/berichte/PHASE_1.3_ERGEBNIS.md`.

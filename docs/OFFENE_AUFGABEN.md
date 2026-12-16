@@ -35,3 +35,9 @@
 - [ ] Gestaltung von Inhalts- und Schlussfolien (Quellenverzeichnis) verbindlich festlegen – Testfolien sind nur Platzhalter.
 - [ ] Zitierform der Vollbelege (Reihenfolge, Stand/Fassung, Abrufdatum) festlegen.
 - [ ] Platzprüfung für Schlussfolien (Überlauf bei langen Einträgen) ergänzen, sobald deren Gestaltung feststeht.
+
+## Aus Phase 1.3 (PHASE_1.3_ERGEBNIS.md)
+- [ ] Sichtprüfung Muster-PPTX (Drive 01) Folien 1–7, Animationstest Folie 5 durch Daniel.
+- [ ] Entscheidungen: Zitierform, Fließtextgrößen, Elementanordnung, Fahrplan, Quellenverzeichnis-Gruppierung, Fußkennzeichnung.
+- [ ] Bildrechte MIL-0002 (CC0 laut Register) bestätigen; Commons-Abruf in Umgebung nicht möglich.
+- [ ] Musterunterrichte > 10 MB (GS 10, GS 05, ZS C 6.1, Potsdam Dark.potx) nur Text/nicht prüfbar.
