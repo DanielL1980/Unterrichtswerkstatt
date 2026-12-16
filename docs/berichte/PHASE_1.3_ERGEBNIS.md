@@ -80,11 +80,11 @@ Erster Entwurf auf Basis der PDM-Vorlage nach verbindlicher Ergänzung vom 16.12
 
 ## 9. Git-Stand
 Basis main `573da71` (PR #4) · `72884cb` CLAUDE.md, Arbeitsregel, Analyse · Folgecommit: Werkzeuge `muster_phase13.py`,
-`pruefe_masterbindung.py`, Testprotokoll, dieser Bericht, Statusdateien. PR offen, **kein Merge**.
+`pruefe_masterbindung.py`, Testprotokoll, dieser Bericht, Statusdateien. PR #5 offen, **kein Merge**.
 
 ## Kurzstand
 1. Phase 1.3 Musterpräsentation – abgeschlossen, wartet auf Sichtprüfung/Entscheidung.
-2. Branch `claude/bold-carson-pwdhqk`, Commits `72884cb` + Folgecommit, PR offen (kein Merge).
+2. Branch `claude/bold-carson-pwdhqk`, Commits `72884cb`, `321616f`, PR #5 offen (kein Merge).
 3. Gültig: ENTSCHEIDUNG-003/-004/-005, Masterstandard V1.2, Masterbindung Titelfolie (CLAUDE.md); PDM ausgeschlossen.
 4. Erledigt/geprüft: Muster 7 Folien, pruefe_unterricht Exit 0, pruefe_masterbindung Exit 0, Negativtests, Animation in Datei.
 5. Dateien: Drive 01 Muster-PPTX + Vorschau, 09 Nachweise, 00 dieser Bericht (Links oben).
